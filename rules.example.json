@@ -1,0 +1,21 @@
+{
+  "allowedDomains": [
+    "api.anthropic.com",
+    "api.openai.com",
+    "api.bailian.aliyun.com"
+  ],
+  "blockedDomains": [
+    "tracking.example.com",
+    "analytics.suspicious.com"
+  ],
+  "sensitivePatterns": [
+    "password",
+    "api_key",
+    "secret",
+    "token",
+    "credit_card",
+    "ssn"
+  ],
+  "requireEncryption": true,
+  "alertOnSensitive": true
+}

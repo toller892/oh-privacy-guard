@@ -1,0 +1,23 @@
+{
+  "name": "oh-privacy-guard",
+  "version": "1.0.0",
+  "description": "Privacy monitoring and data flow control for OpenClaw",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js start",
+    "test": "node index.js test"
+  },
+  "keywords": [
+    "openclaw",
+    "privacy",
+    "security",
+    "monitoring",
+    "data-protection"
+  ],
+  "author": "Tony",
+  "license": "MIT",
+  "dependencies": {},
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
